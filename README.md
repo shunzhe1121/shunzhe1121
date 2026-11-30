@@ -2,9 +2,13 @@
 
 邪道才是我的王道。
 
-99 年温州人，数学专业出身，King's College London 硕士，现在在上海做算法工程。下班后用 AI 做点自己想用的东西，做完就开源。
+数学出身，正在 AI 世界里重新学习如何创造。
 
-*Algorithm engineer in Shanghai. After work I build small tools with AI and open-source them.*
+关注 AI Agent、自动化，以及一个人借助 AI 能完成多少过去做不到的事。
+
+少谈概念，多做实验。做出来的东西，尽量开源。
+
+*Maths background. Exploring the frontier of what one person can build with AI.*
 
 #### 做过的东西
 
