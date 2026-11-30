@@ -18,10 +18,6 @@
 | [resume-md-export-skill](https://github.com/shunzhe1121/resume-md-export-skill) | 把 Markdown 简历转成排版干净的 A4 PDF，中英文都行 |
 | [Simple-Fitness-Dashboard](https://github.com/shunzhe1121/Simple-Fitness-Dashboard) | 一个简单的健身记录看板 |
 
-#### 平时琢磨的
-
-AI Agent、自动化工具、编程实践，以及 AI 怎么改变普通人的工作和生活。
-
 #### 别处的我
 
 - X：[@Xu88084202](https://x.com/Xu88084202)
