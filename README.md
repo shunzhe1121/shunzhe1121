@@ -14,6 +14,7 @@
 
 | 项目 | 是什么 |
 |---|---|
+| [Antares Trading Desk（大火·交易台）](https://github.com/shunzhe1121/antares-trading-desk) | A 股交易记录复盘、按自己的规则提醒的本地看板；导入交割单或连同花顺投资账本，用 Docker 跑在自己电脑上 |
 | [River Runner](https://github.com/shunzhe1121/river-runner) | 离线德州扑克练习，安卓、iPhone 和网页都能用，不联网、没广告 |
 | [resume-md-export-skill](https://github.com/shunzhe1121/resume-md-export-skill) | 把 Markdown 简历转成排版干净的 A4 PDF，中英文都行 |
 | [Simple-Fitness-Dashboard](https://github.com/shunzhe1121/Simple-Fitness-Dashboard) | 一个简单的健身记录看板 |
